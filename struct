@@ -1,0 +1,19 @@
+player/
+│
+├── home.html
+├── style.css
+├── script.js
+├── struct
+│
+├── images/             
+│   ├── song-pic.jpg    
+│   ├── tate.jpg        
+│   ├── sports-car.jpg
+│   ├── tit-for-tat.jpg
+│   └── greedy.jpg      
+│
+└── songs/             
+    ├── housewife.mp3
+    ├── tit-for-tat.mp3
+    ├── sports-car.mp3
+    └── greedy.mp3

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div>
+        <div>
+            <h2 id="head-title">Now playing</h2>
+        </div>
+        <div>
+            <img id="song-image" src="images/song-pic.jpg">
+        </div>
+        <div>
+            <h2 id="song-name"></h2>
+        </div>
+        <div>
+            <h3 id="artist-name"></h3>
+        </div>
+        <div class="progress">
+            <div class="fill"></div>
+        </div>
+        <div class="time">
+            <span id="current">00:00</span>
+            <span id="total">00:00</span>
+        </div>
+        <div class="buttons">
+            <button id="left">◀◀</button>
+            <button id="play"><span id="stop">▶</span></button>
+            <button id="right">▶▶</button>
+        </div>
+        <div class="extra">
+            <button id="lyrics-btn">Текст</button>
+            <button id="download">Скачать</button>
+        </div>
+    </div>
+
+    <div class="playlist" id="playlist"></div>
+
+    <div class="lyrics" id="lyrics">
+        <div class="lyrics-card">
+            <h2 id="lyrics-title"></h2>
+            <pre id="lyrics-text"></pre>
+            <button id="close-lyrics">Закрыть</button>
+        </div>
+    </div>
+
+    <audio id="audio"></audio>
+    <script src="script.js"></script>
+</body>
+</html>
